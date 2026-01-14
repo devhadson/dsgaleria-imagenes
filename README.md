@@ -157,17 +157,16 @@ class Database {
 
 ## Preguntas Frecuentes
 
-#### Pregunta 1
+> **¿Puedo descargar o clonar el código fuente para hacer modificaciones?**
 
-Respuesta 1
-
-#### Pregunta 2
-
-Respuesta 2
+Respuesta: Por supuesto que puedes descargar o clonar y hacer tus propias modificaciones según tu necesidad.
 
 ## 🚀 Acerca de
 😀 Hola, Soy Hadson Paredes 👋
 
-Mis inicios fueron de *programador full stack* y actualmente soy Arquitecto de Soluciones encargo de diseñar e implementar soluciones tecnológicas basado en *Cloud Computing*, *IA* y *Data Science*. Actualmente en mis tiempos libres aún sigo programado aplicaciones relacionados a soluciones *Cloud*, *Web*, *IA* y *Data Science*.
+Mis inicios fueron de *programador full stack* seguidamente como *analista programador, analista de sistemas, líder técnico* y actualmente soy *Arquitecto de Soluciones*, encargado de diseñar e implementar soluciones tecnológicas basado en *Cloud Computing*, *IA*, *IAGen* y *Data Science*. Actualmente en mis tiempos libres aún sigo programado aplicaciones relacionados a soluciones *Cloud*, *Web*, *IA* y *Data Science*.
+
+[**![App Screenshot](/doc/linkedin-16.png "linkedin")**](https://www.linkedin.com/in/hadson-paredes/) 
+[**![App Screenshot](/doc/facebook-16.png "Facebook")**](https://www.facebook.com/hadsonpar/)
 
 > **Lifelong learner**
